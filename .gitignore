@@ -1,0 +1,15 @@
+# Runtime logs & PID files
+inject-debug.log
+inject-logo.pid
+*.log
+*.pid
+
+# Local user backup or temporary build artifacts
+IconGen.exe
+backup-desktop/
+*.orig.lnk
+
+# OS generated files
+Thumbs.db
+.DS_Store
+Desktop.ini
